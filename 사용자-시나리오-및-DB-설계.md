@@ -75,11 +75,11 @@
 
 #### 논리 모델링
 
-![exerd1](https://user-images.githubusercontent.com/41985778/60717297-6e6dad80-9f5c-11e9-8b03-0cd641dfb23a.png)
+![exerd1](https://user-images.githubusercontent.com/41985778/60718154-e046f680-9f5e-11e9-841d-e49b92981b99.png)
 
 #### 물리 모델링
 
-![exerd2](https://user-images.githubusercontent.com/41985778/60717313-74638e80-9f5c-11e9-8bb3-82436727a293.png)
+![exerd2](https://user-images.githubusercontent.com/41985778/60718158-e1782380-9f5e-11e9-8bfb-9ce0b24ea342.png)
 
 #### 고려사항
 
@@ -87,8 +87,8 @@
 
 ![encrypt](https://user-images.githubusercontent.com/41985778/60717332-7c233300-9f5c-11e9-9cbc-9836115f455e.png)
 
-  - 데이터 타입: VARBINARY(64)
-    - 사용이유: 문자열이 암호화될 경우, 어떤 문자가 올지 모르기 때문에 binary형태의 자료형을 선언해 두었다. 또한 MySQL 공식문서에서도 binary형태의 자료형을 권장한다. 크기는 SHA-256과 AES-128 암호화 방법을 고려해 64바이트로 설정했다.
+  - 데이터 타입: VARBINARY(64), VARBINARY(16)
+    - 사용이유: 문자열이 암호화될 경우, 어떤 문자가 올지 모르기 때문에 binary형태의 자료형을 선언해 두었다. 또한 MySQL 공식문서에서도 binary형태의 자료형을 권장한다. 크기는 SHA-256(64 byte)과 AES-128(16 byte) 암호화 방법을 고려하여 설정했다.
     - 참고: [MySQL 공식문서](https://dev.mysql.com/doc/refman/5.7/en/encryption-functions.html)
   - 암호화 테이블: 회원, 주문, 카드정보, 관리자
     - 회원: 비밀번호, 주소, 이메일, 전화번호(일반/휴대)
