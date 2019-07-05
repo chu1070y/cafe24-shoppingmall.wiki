@@ -73,10 +73,10 @@
 
 ## Database 설계
 
-**논리**
+**논리 모델링**
 ![exerd1](https://user-images.githubusercontent.com/41985778/60699243-03a57d80-9f2e-11e9-926c-074a521ec538.png)
 
-**물리**
+**물리 모델링**
 ![exerd2](https://user-images.githubusercontent.com/41985778/60699251-099b5e80-9f2e-11e9-9662-01e054547c38.png)
 
 -----
