@@ -85,7 +85,7 @@
 
 **1. 암호화 정보**
 
-![encrypt](https://user-images.githubusercontent.com/41985778/60717332-7c233300-9f5c-11e9-9cbc-9836115f455e.png)
+![encrypt](https://user-images.githubusercontent.com/41985778/60718508-cb1e9780-9f5f-11e9-9cc1-e81f27f7e39d.png)
 
   - 데이터 타입: VARBINARY(64), VARBINARY(16)
     - 사용이유: 문자열이 암호화될 경우, 어떤 문자가 올지 모르기 때문에 binary형태의 자료형을 선언해 두었다. 또한 MySQL 공식문서에서도 binary형태의 자료형을 권장한다. 크기는 SHA-256(64 byte)과 AES-128(16 byte) 암호화 방법을 고려하여 설정했다.
