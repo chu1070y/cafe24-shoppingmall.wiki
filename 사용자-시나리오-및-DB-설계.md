@@ -73,15 +73,15 @@
 
 ## Database 설계
 
-####논리 모델링
+#### 논리 모델링
 
 ![exerd1](https://user-images.githubusercontent.com/41985778/60717297-6e6dad80-9f5c-11e9-8b03-0cd641dfb23a.png)
 
-####물리 모델링
+#### 물리 모델링
 
 ![exerd2](https://user-images.githubusercontent.com/41985778/60717313-74638e80-9f5c-11e9-8bb3-82436727a293.png)
 
-####고려사항
+#### 고려사항
 
 **1. 암호화 정보**
 
