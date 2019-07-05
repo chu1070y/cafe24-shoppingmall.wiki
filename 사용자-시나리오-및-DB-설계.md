@@ -75,11 +75,11 @@
 
 #### 논리 모델링
 
-![exerd1](https://user-images.githubusercontent.com/41985778/60720571-26ec1f00-9f66-11e9-9365-24ff4954ce3e.png)
+![exerd1](https://user-images.githubusercontent.com/41985778/60722352-9adcf600-9f6b-11e9-93b4-14eea334e832.png)
 
 #### 물리 모델링
 
-![exerd2](https://user-images.githubusercontent.com/41985778/60720572-281d4c00-9f66-11e9-8bc2-ad42c4139a18.png)
+![exerd2](https://user-images.githubusercontent.com/41985778/60722354-9b758c80-9f6b-11e9-9262-a8246105825b.png)
 
 #### 고려사항
 
