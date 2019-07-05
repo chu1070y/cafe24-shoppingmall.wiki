@@ -73,10 +73,40 @@
 
 ## Database 설계
 
-**논리 모델링**
-![exerd1](https://user-images.githubusercontent.com/41985778/60699243-03a57d80-9f2e-11e9-926c-074a521ec538.png)
+####논리 모델링
 
-**물리 모델링**
-![exerd2](https://user-images.githubusercontent.com/41985778/60699251-099b5e80-9f2e-11e9-9662-01e054547c38.png)
+![exerd1](https://user-images.githubusercontent.com/41985778/60717297-6e6dad80-9f5c-11e9-8b03-0cd641dfb23a.png)
+
+####물리 모델링
+
+![exerd2](https://user-images.githubusercontent.com/41985778/60717313-74638e80-9f5c-11e9-8bb3-82436727a293.png)
+
+####고려사항
+
+**1. 암호화 정보**
+
+![encrypt](https://user-images.githubusercontent.com/41985778/60717332-7c233300-9f5c-11e9-9cbc-9836115f455e.png)
+
+  - 데이터 타입: VARBINARY(64)
+    - 사용이유: 문자열이 암호화될 경우, 어떤 문자가 올지 모르기 때문에 binary형태의 자료형을 선언해 두었다. 또한 MySQL 공식문서에서도 binary형태의 자료형을 권장한다. 크기는 SHA-256과 AES-128 암호화 방법을 고려해 64바이트로 설정했다.
+    - 참고: [MySQL 공식문서](https://dev.mysql.com/doc/refman/5.7/en/encryption-functions.html)
+  - 암호화 테이블: 회원, 주문, 카드정보, 관리자
+    - 회원: 비밀번호, 주소, 이메일, 전화번호(일반/휴대)
+    - 주문: 비밀번호, 주소, 이메일, 전화번호(일반/휴대)
+    - 관리자: 비밀번호
+
+**2. 카테고리 테이블**
+
+![category](https://user-images.githubusercontent.com/41985778/60717361-880ef500-9f5c-11e9-9042-c2d4ab4b4e0c.png)
+
+  - 내용: tree 구조로 구성되어 있다. 상위 카테고리가 null일 경우 최상위 카테고리이며 하위 카테고리는 상위 카테고리 컬럼을 명시한다.
+  - 확장성: 몇 개의 카테고리가 있어도 테이블을 늘릴 필요가 없다.
+
+**3. 옵션 테이블**
+
+![option](https://user-images.githubusercontent.com/41985778/60717367-8d6c3f80-9f5c-11e9-8ae8-a53946067c4a.png)
+
+  - 내용: 상품에 해당하는 옵션 내용은 옵션, 세부옵션 테이블에 들어있다. 관리자가 각 옵션과 세부옵션을 등록하면 /로 구분되는 옵션코드가 생성되며(ex) 블랙/M/슬림핏), 옵션코드 각각 재고 및 가격을 설정할 수 있다.
+  - 확장성: 옵션의 갯수와 상관없이 테이블 또는 컬럼을 변경할 필요가 없으며, 옵션당 재고와 추가가격을 설정할 수 있다.
 
 -----
