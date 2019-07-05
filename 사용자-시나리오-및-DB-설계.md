@@ -73,6 +73,10 @@
 
 ## Database 설계
 
-![exerd](https://user-images.githubusercontent.com/41985778/60665588-d1e5d580-9e9f-11e9-8873-8738eda6844d.png)
+**논리**
+![exerd1](https://user-images.githubusercontent.com/41985778/60699243-03a57d80-9f2e-11e9-926c-074a521ec538.png)
+
+**물리**
+![exerd2](https://user-images.githubusercontent.com/41985778/60699251-099b5e80-9f2e-11e9-9662-01e054547c38.png)
 
 -----
