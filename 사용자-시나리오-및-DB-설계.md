@@ -75,11 +75,11 @@
 
 #### 논리 모델링
 
-![exerd1](https://user-images.githubusercontent.com/41985778/60722352-9adcf600-9f6b-11e9-93b4-14eea334e832.png)
+![exerd1](https://user-images.githubusercontent.com/41985778/60722888-1f7c4400-9f6d-11e9-9179-ff11ad5c259a.png)
 
 #### 물리 모델링
 
-![exerd2](https://user-images.githubusercontent.com/41985778/60722354-9b758c80-9f6b-11e9-9262-a8246105825b.png)
+![exerd2](https://user-images.githubusercontent.com/41985778/60722894-21460780-9f6d-11e9-894a-af5fc7a04ba5.png)
 
 #### 고려사항
 
@@ -104,7 +104,7 @@
 
 **3. 옵션 테이블**
 
-![option](https://user-images.githubusercontent.com/41985778/60720575-29e70f80-9f66-11e9-9f05-af93e966a2e0.png)
+![option](https://user-images.githubusercontent.com/41985778/60722898-22773480-9f6d-11e9-9a97-efd097ef96ce.png)
 
   - 내용: 상품에 해당하는 옵션 내용은 옵션, 세부옵션 테이블에 들어있다. 관리자가 각 옵션과 세부옵션을 등록하면 /로 구분되는 옵션이름이 생성되며(ex) 블랙/M/슬림핏), 옵션코드 테이블에서 옵션마다 각각 재고 및 가격을 설정해 상품에 반영할 수 있다.
   - 확장성: 옵션의 갯수와 상관없이 테이블 또는 컬럼을 변경할 필요가 없으며, 옵션당 재고와 추가가격을 설정할 수 있다.
