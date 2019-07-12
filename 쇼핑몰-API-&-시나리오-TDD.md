@@ -38,15 +38,15 @@
 
   |파라미터    |설명| 제한사항    |필수|타입|
   |---|-------|-----|---|---|
-  |id         |아이디|길이제한 4 ~ 18, 한글,특수문자 입력 불가|O|String|
-  |pw         |비밀번호|최소 8자리 길이에 숫자, 문자, 특수문자 각각 1개 이상 포함|O|String|
-  |name       |이름||O|String|
-  |addr       |주소||X|String|
-  |email      |이메일|@Email 어노테이션 사용(이메일 형식 검사)|O|String|
-  |tel_home   |일반전화|일반전화 형식 검사|X|String|
-  |tel_phone  |휴대전화|휴대전화 형식 검사|O|String|
-  |gender     |성별||X|String|
-  |birthdate  |생년월일||X|String|
+  |id|아이디|길이제한 4 ~ 18, 한글,특수문자 입력 불가|O|String|
+  |pw|비밀번호|최소 8자리 길이에 숫자, 문자, 특수문자 각각 1개 이상 포함|O|String|
+  |name|이름||O|String|
+  |addr|주소||X|String|
+  |email|이메일|@Email 어노테이션 사용(이메일 형식 검사)|O|String|
+  |tel_home|일반전화|일반전화 형식 검사|X|String|
+  |tel_phone|휴대전화|휴대전화 형식 검사|O|String|
+  |gender|성별||X|String|
+  |birthdate|생년월일||X|String|
 
 ![registerMember](https://user-images.githubusercontent.com/41985778/61129132-b3f72100-a4ee-11e9-87a5-68e24bee601b.png)
 
