@@ -84,10 +84,10 @@
 
   **Request**
 
-  |파라미터|설명|필수|타입|
-  |-------|----|---|---|---|
-  |id|아이디|O|String|
-  |pw|비밀번호|O|String|
+|파라미터|설명|필수|타입|
+|-------|----|---|---|
+|id|아이디|O|String|
+|pw|비밀번호|O|String|
 
 ![adminlogin](https://user-images.githubusercontent.com/41985778/61129113-ad68a980-a4ee-11e9-8017-3c37ef64cc3f.png)
 
